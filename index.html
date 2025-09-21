@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Quiz App</h1>
+  <div>
+    <p id="question">Loading question...</p>
+    <ul id="quizOption"></ul>
+  </div>
+  <div id="score">Score: 0</div>
+  <button id="nextBtn" onclick="goToNext()" disabled>Next Question</button>
+  <button id="restartBtn" onclick="restartQuiz()" style="display:none;">Restart Quiz</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
